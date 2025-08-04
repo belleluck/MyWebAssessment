@@ -1,0 +1,31 @@
+
+@model List<MyWebAssessment.Models.ProjectModel>
+
+@{
+    ViewData["Title"] = "Setup Page";
+}
+
+<h2>Setup Project and Tasks</h2>
+<form asp-action="AddProject" method="post">
+    <input type="text" name="name" placeholder="Project name" required />
+    <button type="=submit">Add Project</button>
+</form>
+
+@foreach (var project in Model) 
+{
+    <hr />
+    <h4>@project.Name</h4>
+
+    <form asp-action="AddTask" method="post" style="margin-top:5px;">
+        <input type="hidden" name="projectId" value="@project.Id" />
+        <input type="text" name="name" placeholder="Task name" required />
+        <button type="submit">Add Task</button>
+    </form>
+
+    <ul>
+        @foreach (var task in project.Tasks ?? new List<MyWebAssessment.Models.TaskItemModel>())
+        {
+            <li>@task.Name</li>
+        }
+    </ul>
+}

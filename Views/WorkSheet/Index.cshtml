@@ -1,0 +1,56 @@
+@model dynamic
+@{
+    ViewData["Title"] = "WorkSheet Page";
+    var projects = ViewBag.Projects as List<MyWebAssessment.Models.ProjectModel>;
+}
+
+<h2>Work Sheet Entry</h2>
+
+<table>
+    <tr>
+        <th>Date</th>
+        <th>Time In</th>
+        <th>Time Out</th>
+        <th>Project</th>
+        <th>Task</th>
+    </tr>
+    <tr>
+        <td><input type="date" /></td>
+        <td><input type="time" id="timeIn" /></td>
+        <td><input type="time" id="timeOut" /></td>
+        <td>
+            <select id="projectSelect" onchange="loadTasks()">
+                <option>Select</option>
+                @if (projects != null)
+                {
+                    foreach (var p in projects)
+                    {
+                        <option value="@p.Id">@p.Name</option>
+                    }
+                }
+            </select>
+        </td>
+        <td>
+            <select id="taskSelect">
+                <option>Select Project First</option>
+            </select>
+        </td>
+    </tr>
+</table>
+
+@section Scripts {
+    <script>
+        function loadTasks() {
+            var projectId = document.getElementById("projectSelect").value;
+            fetch('/WorkSheet/GetTasks?projectId=' + projectId)
+                .then(res => res.json())
+                .then(data => {
+                    let taskDropdown = document.getElementById("taskSelect");
+                    taskDropdown.innerHTML = '';
+                    data.forEach(task => {
+                        taskDropdown.innerHTML += `<option value="${task.id}">${task.name}</option>`;
+                    });
+                });
+        }
+    </script>
+}
