@@ -156,3 +156,4 @@
 /Users/bellelucklow/Documents/Software Development/Web/MyWebAssessment/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
 /Users/bellelucklow/Documents/Software Development/Web/MyWebAssessment/obj/Debug/net8.0/MyWebAssessment.csproj.AssemblyReference.cache
 /Users/bellelucklow/Documents/Software Development/Web/MyWebAssessment/obj/Debug/net8.0/MyWebAss.ABEF7F2F.Up2Date
+/Users/bellelucklow/Documents/Software Development/Web/MyWebAssessment/obj/Debug/net8.0/MyWebAssessment.sourcelink.json
