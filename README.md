@@ -15,7 +15,7 @@ This web application allows users to manage Projects and Tasks (Setup Page) and 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/MyWebAssessment.git
+git clone https://github.com/belleluck/MyWebAssessment.git
 cd MyWebAssessment
 ```
 
@@ -43,7 +43,7 @@ dotnet ef migrations add InitialCreate
 dotnet run
 ```
 
-Then open your browser at: `https://localhost:5001` or `http://localhost:5000`
+Then open your browser at: `https://localhost:5001` or `http://localhost:5000` or any port that your device use for running this project
 
 ---
 
@@ -100,4 +100,3 @@ dotnet ef database drop
 - Microsoft.EntityFrameworkCore.Sqlite
 - Microsoft.EntityFrameworkCore.Tools
 - ASP.NET Core MVC
-
