@@ -9,14 +9,14 @@ Objective: Create the web application which contains the 2 pages as follow
 
 1. Setup Page for Project and Task
 
-Project is main code
-Task is sub code of project
-Each project has many task
-Example,
-Project A – task1
-Project A – task2
-Project B – task3
-Project B – task4
+- Project is main code
+- Task is sub code of project
+- Each project has many task
+- Example,
+  - Project A – task1
+  - Project A – task2
+  - Project B – task3
+  - Project B – task4
 
 2. Work Sheet page
 
