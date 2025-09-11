@@ -4,8 +4,8 @@ This web application allows users to manage Projects and Tasks (Setup Page) and 
 
 ## 📄 Assessment Instruction
 
-Requirement: Developed in MVC structure by ASP .NET
-Objective: Create the web application which contains the 2 pages as follow
+- Requirement: Developed in MVC structure by ASP .NET
+- Objective: Create the web application which contains the 2 pages as follow
 
 1. Setup Page for Project and Task
 
