@@ -2,6 +2,35 @@
 
 This web application allows users to manage Projects and Tasks (Setup Page) and track working hours via a Work Sheet page.
 
+## 📄 Assessment Instruction
+
+Requirement: Developed in MVC structure by ASP .NET
+Objective: Create the web application which contains the 2 pages as follow
+
+1. Setup Page for Project and Task
+
+Project is main code
+Task is sub code of project
+Each project has many task
+Example,
+Project A – task1
+Project A – task2
+Project B – task3
+Project B – task4
+
+2. Work Sheet page
+
+- Provide input form which contains columns: Date, Time In, Timeout, Work Hours, Project and Task
+- The form is inline edit, which allow to add row and delete row for work sheet
+- Select date by date picker
+- Input Time in and Timeout by masking HH:mm
+- Work Hours is calculated automatically with formula Time Out minus Time In, 9am to 1pm is 4 working hours
+- For Project and Task, they are selected from dropdown list which retrieved from setup page
+- When choose project from dropdown, sub code dropdown need to be refresh and only show those sub code belong to selected project
+- Must prevent duplicate project and task at the same day
+
+---
+
 ## 🔧 Requirements
 
 - .NET SDK 6.0+ (or latest LTS)
